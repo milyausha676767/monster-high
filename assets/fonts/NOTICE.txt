@@ -1,0 +1,7 @@
+Шрифты в этой папке распространяются по лицензии SIL Open Font License 1.1.
+
+- Unbounded — © The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+- Nunito — © The Nunito Project Authors (https://github.com/googlefonts/nunito)
+- Caveat — © The Caveat Project Authors (https://github.com/googlefonts/caveat)
+
+Файлы представляют собой локализованные WOFF2-наборы (кириллица и латиница) и используются локально, без обращения к внешним сервисам.
